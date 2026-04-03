@@ -1,0 +1,43 @@
+.nav {
+  display: flex;
+  align-items: center;
+  background: var(--color-bg-light);
+  border-bottom: var(--border-pixel) var(--color-text-dim);
+}
+
+.tab {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  padding: var(--space-sm) var(--space-md);
+  background: none;
+  border: none;
+  color: var(--color-text-dim);
+  cursor: pointer;
+  transition: all 0.1s;
+}
+
+.tab:hover {
+  background: var(--color-bg-card);
+}
+
+.active {
+  color: var(--color-accent);
+  border-bottom: 2px solid var(--color-accent);
+}
+
+.searchBtn {
+  padding: var(--space-sm) var(--space-md);
+  background: none;
+  border: none;
+  border-left: 1px solid var(--color-text-dim);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.searchBtn:hover {
+  background: var(--color-bg-card);
+}

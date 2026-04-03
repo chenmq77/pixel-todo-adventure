@@ -1,0 +1,37 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-sm) var(--space-md);
+  background: var(--color-bg-light);
+  border-bottom: var(--border-pixel) var(--color-accent);
+  min-height: 48px;
+}
+
+.avatar {
+  flex-shrink: 0;
+}
+
+.level {
+  flex-shrink: 0;
+  color: var(--color-accent);
+}
+
+.xpBar {
+  flex: 1;
+  min-width: 100px;
+}
+
+.xpText {
+  font-family: var(--font-pixel);
+  font-size: 7px;
+  color: var(--color-text-dim);
+  display: block;
+  text-align: center;
+  margin-top: 2px;
+}
+
+.stats {
+  flex-shrink: 0;
+  color: var(--color-text-dim);
+}
